@@ -1,0 +1,1 @@
+We currently use Github actions to process releases. To prevent releases on developing branches, tags are to only be added to main after a merge.
